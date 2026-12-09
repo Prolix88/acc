@@ -1,0 +1,1087 @@
+{
+  "schema": "acc-anchor-notes-2",
+  "era_profile": "acc-annual-v1",
+  "annual_offset": "13797310000",
+  "current_nominal_label": "13797312026",
+  "scientific_reference": "https://arxiv.org/abs/1807.06209",
+  "anchors": [
+    {
+      "id": "origin",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "origin",
+      "source_expression": "Nominal origin",
+      "source": "https://arxiv.org/abs/1807.06209",
+      "reference": "conventional origin",
+      "input_values": [
+        0
+      ],
+      "nominal_projection": [
+        0
+      ],
+      "display_grid_years": 1,
+      "display_acc": "0",
+      "label": "Hot Big Bang",
+      "date_shape": "nominal_origin"
+    },
+    {
+      "id": "nucleosynthesis",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "first_minutes",
+      "source_expression": "First few minutes after the hot Big Bang",
+      "source": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf",
+      "reference": "elapsed minutes within ACC year zero",
+      "input_values": [
+        0
+      ],
+      "nominal_projection": [
+        0
+      ],
+      "display_grid_years": 1,
+      "display_acc": "0 · first minutes",
+      "label": "Primordial nuclei",
+      "date_shape": "within_year"
+    },
+    {
+      "id": "cmb",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "About 380,000 years after the hot Big Bang",
+      "source": "https://science.nasa.gov/universe/stories/quick-reads/what-can-we-learn-from-the-universes-baby-picture/",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        380000
+      ],
+      "nominal_projection": [
+        380000
+      ],
+      "display_grid_years": 10000,
+      "display_acc": "≈ 380 000",
+      "label": "The oldest light we can see",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "mom-z14",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "About 280 million years after the hot Big Bang, model-dependent",
+      "source": "https://arxiv.org/abs/2505.11263",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        280000000
+      ],
+      "nominal_projection": [
+        280000000
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 280 000 000",
+      "label": "MoM-z14 at cosmic dawn",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "early-quasar",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "About 670 million years after the hot Big Bang, model-dependent",
+      "source": "https://doi.org/10.3847/2041-8213/abd8c6",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        670000000
+      ],
+      "nominal_projection": [
+        670000000
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 670 000 000",
+      "label": "A billion-solar-mass black hole",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "reionization",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "About 700 million years after the hot Big Bang, Planck’s model-dependent description",
+      "source": "https://planck.ipac.caltech.edu/news/planck16-003",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        700000000
+      ],
+      "nominal_projection": [
+        700000000
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 700 000 000",
+      "label": "A midpoint in reionisation",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "wolfe-disk",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "About 1.5 billion years after the hot Big Bang, model-dependent",
+      "source": "https://doi.org/10.1038/s41586-020-2276-y",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        1500000000
+      ],
+      "nominal_projection": [
+        1500000000
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 1 500 000 000",
+      "label": "Wolfe Disk",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "quiescent-galaxy",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "Measured redshift 3.205 ± 0.005; rounded elapsed age from the Planck flat ΛCDM scale",
+      "source": "https://doi.org/10.1038/s41586-024-07191-9",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        2000000000
+      ],
+      "nominal_projection": [
+        2000000000
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 2 000 000 000",
+      "label": "A massive galaxy already quiet",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "cosmic-noon",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "Approximate peak of fitted star-formation rate density, 3.5 Gyr after the hot Big Bang",
+      "source": "https://arxiv.org/abs/1403.0007",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        3500000000
+      ],
+      "nominal_projection": [
+        3500000000
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 3 500 000 000",
+      "label": "Cosmic noon",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "gaia-enceladus",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "age",
+      "source_expression": "About 10 billion years ago in the published reconstruction",
+      "source": "https://www.nature.com/articles/s41586-018-0625-x",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        10000000000
+      ],
+      "nominal_projection": [
+        3797312026
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 3 800 000 000",
+      "label": "A merger in the Milky Way’s past",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "thin-disk",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "age",
+      "source_expression": "Approximate 8 Gyr division in the study’s stellar age–metallicity distribution",
+      "source": "https://doi.org/10.1038/s41586-022-04496-5",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        8000000000
+      ],
+      "nominal_projection": [
+        5797312026
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 5 800 000 000",
+      "label": "A quieter phase of Milky Way growth",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "accelerating-expansion",
+      "group": "From hot expansion to the Milky Way",
+      "kind": "elapsed",
+      "source_expression": "PDG tabulation of Planck flat ΛCDM: 7.70 ± 0.10 Gyr at zero acceleration",
+      "source": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-astrophysical-constants.pdf#page=2",
+      "reference": "elapsed years since the hot Big Bang, model-dependent",
+      "input_values": [
+        7700000000
+      ],
+      "nominal_projection": [
+        7700000000
+      ],
+      "display_grid_years": 100000000,
+      "display_acc": "≈ 7 700 000 000",
+      "label": "Cosmic expansion starts to speed up",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "cai",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "4,567.30 ± 0.16 million years",
+      "source": "https://doi.org/10.1126/science.1226919",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        4567300000
+      ],
+      "nominal_projection": [
+        9230012026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 9 230 000 000",
+      "label": "The first dated Solar System solids",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "earth-lead-age",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "About 4.54 Ga; USGS reports uncertainty of less than 1 percent",
+      "source": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        4540000000
+      ],
+      "nominal_projection": [
+        9257312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 9 260 000 000",
+      "label": "Earth’s age from lead isotopes",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "lunar-zircons",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "Differentiation by about 4.51 billion years ago; model-dependent",
+      "source": "https://escholarship.org/uc/item/9pb7v05f",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        4510000000
+      ],
+      "nominal_projection": [
+        9287312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "By ≈ 9 290 000 000",
+      "label": "Early lunar crust",
+      "date_shape": "latest_bound"
+    },
+    {
+      "id": "hadean-zircon",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "Approximately 4.4 billion years ago",
+      "source": "https://www.nature.com/articles/ngeo2075",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        4400000000
+      ],
+      "nominal_projection": [
+        9397312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 9 400 000 000",
+      "label": "An Australian zircon from the Hadean",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "isua-pillow-lava",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "Pillow basalts in the 3.8–3.7 Ga Isua rocks; bracket refers to the dated rock sequence",
+      "source": "https://doi.org/10.5026/jgeography.120.869",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        3800000000,
+        3700000000
+      ],
+      "nominal_projection": [
+        9997312026,
+        10097312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 10 000 000 000–10 100 000 000",
+      "label": "Lava cools underwater at Isua",
+      "date_shape": "evidence_bracket"
+    },
+    {
+      "id": "dresser",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "About 3.48 billion years ago",
+      "source": "https://www.nature.com/articles/ncomms15263",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        3480000000
+      ],
+      "nominal_projection": [
+        10317312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 10 320 000 000",
+      "label": "Life in an ancient hot-spring setting",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "strelley",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "About 3.43 billion years ago",
+      "source": "https://www.nature.com/articles/nature04764",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        3430000000
+      ],
+      "nominal_projection": [
+        10367312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 10 370 000 000",
+      "label": "A microbial reef",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "oxygenation",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "About 2.33 billion years ago in this record",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928975/",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        2330000000
+      ],
+      "nominal_projection": [
+        11467312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 11 470 000 000",
+      "label": "Oxygen accumulates in the atmosphere",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "qingshania",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "Approximately 1,635 Ma for the Chuanlinggou Formation containing the microfossils",
+      "source": "https://doi.org/10.1126/sciadv.adk3208",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        1635000000
+      ],
+      "nominal_projection": [
+        12162312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 12 160 000 000",
+      "label": "Cells in a chain",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "bangiomorpha",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "1.047 +0.013/−0.017 billion years",
+      "source": "https://doi.org/10.1130/G39829.1",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        1047000000
+      ],
+      "nominal_projection": [
+        12750312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 12 750 000 000",
+      "label": "A fossil red alga",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "sturtian",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "Approximately 717–661 million years ago; event span",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12067226/",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        717000000,
+        661000000
+      ],
+      "nominal_projection": [
+        13080312026,
+        13136312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 080 000 000–13 140 000 000",
+      "label": "The Sturtian glaciation",
+      "date_shape": "process_span"
+    },
+    {
+      "id": "marinoan-end",
+      "group": "From Solar System dust to a living Earth",
+      "kind": "age",
+      "source_expression": "About 635 million years ago",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12067226/",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        635000000
+      ],
+      "nominal_projection": [
+        13162312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 160 000 000",
+      "label": "A second Snowball Earth thaws",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "dickinsonia",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Roughly 558 million years ago; dated fossil-bearing interval",
+      "source": "https://doi.org/10.1126/science.aau9710",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        558000000
+      ],
+      "nominal_projection": [
+        13239312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 240 000 000",
+      "label": "Ediacaran animals",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "cambrian",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Approximately 539 million years ago",
+      "source": "https://stratigraphy.org/chart/",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        539000000
+      ],
+      "nominal_projection": [
+        13258312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 260 000 000",
+      "label": "Cambrian boundary",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "cairo-forest",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Mid-Givetian fossil soil, around 386 Ma (Cardiff University research announcement gives the numerical age)",
+      "source": "https://doi.org/10.1016/j.cub.2019.11.067",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        386000000
+      ],
+      "nominal_projection": [
+        13411312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 410 000 000",
+      "label": "A forest floor at Cairo, New York",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "tiktaalik",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Approximately 375 million years ago",
+      "source": "https://doi.org/10.1038/nature04639",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        375000000
+      ],
+      "nominal_projection": [
+        13422312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 420 000 000",
+      "label": "A fish with limb-like fins",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "end-permian",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Approximately 252 million years ago",
+      "source": "https://stratigraphy.org/chart/",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        252000000
+      ],
+      "nominal_projection": [
+        13545312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 550 000 000",
+      "label": "Permian–Triassic boundary",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "archaeopteryx",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Around 150 Ma, rounded Late Jurassic fossil age",
+      "source": "https://www.nhm.ac.uk/discover/what-were-the-first-birds-like.html",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        150000000
+      ],
+      "nominal_projection": [
+        13647312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 650 000 000",
+      "label": "Feathers and a bony tail",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "kpg",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Approximately 66 million years ago",
+      "source": "https://eprints.gla.ac.uk/79877/",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        66000000
+      ],
+      "nominal_projection": [
+        13731312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 730 000 000",
+      "label": "Chicxulub and the K–Pg boundary",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "petm",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Approximately 56 million years ago",
+      "source": "https://www.nature.com/articles/s41561-026-02012-2",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        56000000
+      ],
+      "nominal_projection": [
+        13741312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 740 000 000",
+      "label": "A pulse of carbon and warming",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "maiacetus",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "47.5 Ma, middle Eocene",
+      "source": "https://doi.org/10.1371/journal.pone.0004366",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        47500000
+      ],
+      "nominal_projection": [
+        13749812026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 750 000 000",
+      "label": "A whale with weight-bearing limbs",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "local-bubble",
+      "group": "A changing Earth and its neighbourhood",
+      "kind": "age",
+      "source_expression": "Approximately 14 Ma for inferred onset of the supernovae that produced the Local Bubble",
+      "source": "https://doi.org/10.1038/s41586-021-04286-5",
+      "reference": "nominal present (2026 CE), approximate mapping of reported geological lookback",
+      "input_values": [
+        14000000
+      ],
+      "nominal_projection": [
+        13783312026
+      ],
+      "display_grid_years": 10000000,
+      "display_acc": "≈ 13 780 000 000",
+      "label": "The Local Bubble begins to form",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "sahelanthropus",
+      "group": "Traces of human lives",
+      "kind": "relative",
+      "source_expression": "Approximately 7 Ma for Sahelanthropus tchadensis material in Chad; interpretations of locomotion remain debated",
+      "source": "https://doi.org/10.1126/sciadv.adv0130",
+      "reference": "nominal present (2026 CE), educational placement of reported lookback",
+      "input_values": [
+        7000000
+      ],
+      "nominal_projection": [
+        13790312026
+      ],
+      "display_grid_years": 100000,
+      "display_acc": "≈ 13 790 300 000",
+      "label": "An early hominin in Chad",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "nyayanga",
+      "group": "Traces of human lives",
+      "kind": "relative",
+      "source_expression": "3.032–2.581 million years ago; published site dating range",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36758076/",
+      "reference": "nominal present (2026 CE), educational placement of reported lookback",
+      "input_values": [
+        3032000,
+        2581000
+      ],
+      "nominal_projection": [
+        13794280026,
+        13794731026
+      ],
+      "display_grid_years": 100000,
+      "display_acc": "≈ 13 794 300 000–13 794 700 000",
+      "label": "Oldowan tools at Nyayanga",
+      "date_shape": "evidence_bracket"
+    },
+    {
+      "id": "irhoud",
+      "group": "Traces of human lives",
+      "kind": "relative",
+      "source_expression": "315,000 ± 34,000 years",
+      "source": "https://doi.org/10.1038/nature22335",
+      "reference": "nominal present (2026 CE), educational placement of reported lookback",
+      "input_values": [
+        315000
+      ],
+      "nominal_projection": [
+        13796997026
+      ],
+      "display_grid_years": 1000,
+      "display_acc": "≈ 13 796 997 000",
+      "label": "Early *Homo sapiens* at Jebel Irhoud",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "muna-stencil",
+      "group": "Traces of human lives",
+      "kind": "relative_latest",
+      "source_expression": "Minimum age of 67.8 ka for the stencil, based on 71.6 ± 3.8 ka overlying calcite",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916292/",
+      "reference": "nominal present (2026 CE), projected upper bound on ACC placement; rounding is display only",
+      "input_values": [
+        67800
+      ],
+      "nominal_projection": [
+        13797244226
+      ],
+      "display_grid_years": 1000,
+      "display_acc": "By ≈ 13 797 244 000",
+      "label": "A hand stencil on Muna",
+      "date_shape": "latest_bound"
+    },
+    {
+      "id": "glacial-maximum",
+      "group": "Traces of human lives",
+      "kind": "relative",
+      "source_expression": "Most ice sheets at Last Glacial Maximum positions from 26.5 ka to 19–20 ka; ledger displays the wider envelope, not a single globally synchronous end",
+      "source": "https://doi.org/10.1126/science.1172873",
+      "reference": "nominal present (2026 CE), educational placement of reported lookback",
+      "input_values": [
+        26500,
+        19000
+      ],
+      "nominal_projection": [
+        13797285526,
+        13797293026
+      ],
+      "display_grid_years": 1000,
+      "display_acc": "≈ 13 797 286 000–13 797 293 000",
+      "label": "Ice sheets near their greatest extent",
+      "date_shape": "process_span"
+    },
+    {
+      "id": "white-sands",
+      "group": "Traces of human lives",
+      "kind": "relative",
+      "source_expression": "Approximately 23,000–21,000 years ago, bracket",
+      "source": "https://www.usgs.gov/publications/independent-age-estimates-resolve-controversy-ancient-human-footprints-white-sands",
+      "reference": "nominal present (2026 CE), educational placement of reported lookback",
+      "input_values": [
+        23000,
+        21000
+      ],
+      "nominal_projection": [
+        13797289026,
+        13797291026
+      ],
+      "display_grid_years": 1000,
+      "display_acc": "≈ 13 797 289 000–13 797 291 000",
+      "label": "Footprints at White Sands",
+      "date_shape": "evidence_bracket"
+    },
+    {
+      "id": "shubayqa",
+      "group": "Traces of human lives",
+      "kind": "bp",
+      "source_expression": "About 14,400 calibrated years BP",
+      "source": "https://doi.org/10.1073/pnas.1801071115",
+      "reference": "1950 CE, calibrated calendar years BP",
+      "input_values": [
+        14400
+      ],
+      "nominal_projection": [
+        13797297550
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 297 600",
+      "label": "Bread before agriculture",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "holocene",
+      "group": "Traces of human lives",
+      "kind": "b2k",
+      "source_expression": "11,700 years b2k, maximum counting error 99 years",
+      "source": "https://stratigraphy.org/gssps/files/holocene.pdf",
+      "reference": "2000 CE, calendar years b2k",
+      "input_values": [
+        11700
+      ],
+      "nominal_projection": [
+        13797300300
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 300 300",
+      "label": "Formal Holocene boundary",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "gobekli",
+      "group": "Traces of human lives",
+      "kind": "civil_range",
+      "source_expression": "9600–8200 BCE",
+      "source": "https://whc.unesco.org/en/list/1572",
+      "reference": "bracket in astronomical Gregorian year",
+      "input_values": [
+        -9599,
+        -8199
+      ],
+      "nominal_projection": [
+        13797300401,
+        13797301801
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 300 400–13 797 301 800",
+      "label": "Göbekli Tepe",
+      "date_shape": "evidence_bracket"
+    },
+    {
+      "id": "catalhoyuk-east",
+      "group": "Traces of human lives",
+      "kind": "civil_range",
+      "source_expression": "East Mound occupation c. 7400–6200 BCE; bounds are astronomical year numbers",
+      "source": "https://whc.unesco.org/en/list/1405/",
+      "reference": "bracket in astronomical Gregorian year",
+      "input_values": [
+        -7399,
+        -6199
+      ],
+      "nominal_projection": [
+        13797302601,
+        13797303801
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 302 600–13 797 303 800",
+      "label": "Life at Çatalhöyük",
+      "date_shape": "process_span"
+    },
+    {
+      "id": "belovode",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "Copper slag dated circa 5000 BCE",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10059796/",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        -4999
+      ],
+      "nominal_projection": [
+        13797305001
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 305 000",
+      "label": "Copper smelting at Belovode",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "early-uruk-tablets",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "The Met estimates the earliest tablets at around 3300 BCE; its illustrated malt-and-barley tablet is later, 3100–2900 BCE",
+      "source": "https://cdli.earth/artifacts/1024",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        -3299
+      ],
+      "nominal_projection": [
+        13797306701
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 306 700",
+      "label": "Early account tablets at Uruk",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "beer-tablet",
+      "group": "Traces of human lives",
+      "kind": "civil_range",
+      "source_expression": "3100–3000 BCE",
+      "source": "https://artsandculture.google.com/asset/the-first-writing-counting-beer-for-the-workers/fgF9ioy89DC2Uw",
+      "reference": "bracket in astronomical Gregorian year",
+      "input_values": [
+        -3099,
+        -2999
+      ],
+      "nominal_projection": [
+        13797306901,
+        13797307001
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 306 900–13 797 307 000",
+      "label": "A tablet records beer rations",
+      "date_shape": "evidence_bracket"
+    },
+    {
+      "id": "dholavira-early",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "Earliest occupation c. 3000 BCE according to the World Heritage inscription decision",
+      "source": "https://whc.unesco.org/en/decisions/7954/",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        -2999
+      ],
+      "nominal_projection": [
+        13797307001
+      ],
+      "display_grid_years": 100,
+      "display_acc": "≈ 13 797 307 000",
+      "label": "The earliest settlement at Dholavira",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "giza",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "Circa 2550 BCE, expressed as astronomical Gregorian year −2549 for mapping",
+      "source": "https://giza.fas.harvard.edu/gizaintro/",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        -2549
+      ],
+      "nominal_projection": [
+        13797307451
+      ],
+      "display_grid_years": 50,
+      "display_acc": "≈ 13 797 307 450",
+      "label": "Khufu’s pyramid at Giza",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "uluburun",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "Circa 1320 BCE; INA project estimate 1320 ± 15 BCE",
+      "source": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        -1319
+      ],
+      "nominal_projection": [
+        13797308681
+      ],
+      "display_grid_years": 10,
+      "display_acc": "≈ 13 797 308 680",
+      "label": "A merchant ship sinks off Uluburun",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "lumbini",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "249 BCE as assigned by the UNESCO listing; commemorative inscription, not the birth of the Buddha",
+      "source": "https://whc.unesco.org/en/list/666/",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        -248
+      ],
+      "nominal_projection": [
+        13797309752
+      ],
+      "display_grid_years": 1,
+      "display_acc": "≈ 13 797 309 752",
+      "label": "Ashoka’s pillar at Lumbini",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "diamond-sutra",
+      "group": "Traces of human lives",
+      "kind": "civil",
+      "source_expression": "11 May 868 CE, Gregorian year label with source historical date preserved",
+      "source": "https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/",
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        868
+      ],
+      "nominal_projection": [
+        13797310868
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 310 868",
+      "label": "The printed *Diamond Sutra*",
+      "date_shape": "recorded_year"
+    },
+    {
+      "id": "lanse-aux-meadows",
+      "group": "Traces of human lives",
+      "kind": "civil",
+      "source_expression": "1021 CE timber felling year, annually resolved tree-ring dating",
+      "source": "https://www.nature.com/articles/s41586-021-03972-8",
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        1021
+      ],
+      "nominal_projection": [
+        13797311021
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 311 021",
+      "label": "Norse woodworking in Newfoundland",
+      "date_shape": "recorded_year"
+    },
+    {
+      "id": "crab-guest-star",
+      "group": "Traces of human lives",
+      "kind": "civil",
+      "source_expression": "1054 CE, year of recorded observation on Earth",
+      "source": "https://science.nasa.gov/missions/hubble/peering-into-the-heart-of-the-crab-nebula/",
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        1054
+      ],
+      "nominal_projection": [
+        13797311054
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 311 054",
+      "label": "The guest star of 1054",
+      "date_shape": "recorded_year"
+    },
+    {
+      "id": "gutenberg",
+      "group": "Traces of human lives",
+      "kind": "civil_approx",
+      "source_expression": "About 1455 CE",
+      "source": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+      "reference": "approximate astronomical Gregorian year",
+      "input_values": [
+        1455
+      ],
+      "nominal_projection": [
+        13797311455
+      ],
+      "display_grid_years": 1,
+      "display_acc": "≈ 13 797 311 455",
+      "label": "A printed Gutenberg Bible",
+      "date_shape": "estimate"
+    },
+    {
+      "id": "apollo",
+      "group": "From leaving Earth to listening to the universe",
+      "kind": "civil",
+      "source_expression": "20 July 1969 CE",
+      "source": "https://www.nasa.gov/mission/apollo-11/",
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        1969
+      ],
+      "nominal_projection": [
+        13797311969
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 311 969",
+      "label": "Apollo 11 lands on the Moon",
+      "date_shape": "recorded_year"
+    },
+    {
+      "id": "voyager",
+      "group": "From leaving Earth to listening to the universe",
+      "kind": "civil",
+      "source_expression": "25 August 2012 CE",
+      "source": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        2012
+      ],
+      "nominal_projection": [
+        13797312012
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 312 012",
+      "label": "Voyager 1 crosses the heliopause",
+      "date_shape": "recorded_year"
+    },
+    {
+      "id": "gw170817",
+      "group": "From leaving Earth to listening to the universe",
+      "kind": "civil",
+      "source_expression": "17 August 2017 CE; observation date",
+      "source": "https://dcc.ligo.org/LIGO-P170817/public",
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        2017
+      ],
+      "nominal_projection": [
+        13797312017
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 312 017",
+      "label": "Gravitational waves from a neutron-star merger reach Earth",
+      "date_shape": "recorded_year"
+    },
+    {
+      "id": "edition",
+      "group": "From leaving Earth to listening to the universe",
+      "kind": "civil",
+      "source_expression": "2026 CE",
+      "source": null,
+      "reference": "astronomical Gregorian year",
+      "input_values": [
+        2026
+      ],
+      "nominal_projection": [
+        13797312026
+      ],
+      "display_grid_years": 1,
+      "display_acc": "13 797 312 026",
+      "label": "2026 CE, or 12026 HE",
+      "date_shape": "reference_year"
+    }
+  ]
+}
